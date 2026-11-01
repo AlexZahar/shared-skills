@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arize FDE Foundations"
+  short_description: "Hands-on AX foundations with a learner-led tutor"
+  default_prompt: "Use $arize-fde-course to start or resume my FDE course. Guide me one step at a time; I will write and run the exercises."

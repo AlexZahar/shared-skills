@@ -1,0 +1,11 @@
+{
+  "case_id": "case-01",
+  "question": "",
+  "context": "{}",
+  "history": [],
+  "observed_output": "",
+  "expected_behavior": "",
+  "gt_supported": "",
+  "label_reason": "",
+  "required_sections": []
+}
